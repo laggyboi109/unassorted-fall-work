@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="styles.css">
+  <title>Lawson Heritage College of Science & Arts</title>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="header-inner">
+    <h1 class="site-title">Lawson Heritage College of Science & Arts</h1>
+
+    <nav class="topnav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="servcie.html">Programs</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO SECTION (Morehouse-style banner) -->
+<section class="hero">
+  <div class="hero-overlay">
+    <div class="hero-content">
+      <h2>Excellence. Innovation. Heritage.</h2>
+      <p>Shaping the next generation of Black creators in technology, art, and design.</p>
+      <button onclick="openModal()" class="hero-btn">Apply Now</button>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- MAIN CONTENT SECTION -->
+<main class="content-section">
+  <h2>Welcome to Lawson Heritage</h2>
+  <p>
+    The Lawson Heritage College of Science & Arts is dedicated to video game creation, art design, and sound design.
+    Located in Durham, North Carolina—known as Black Wall Street—we champion Black excellence in technology and
+    empower students to build the future of digital creation.
+  </p>
+</main>
+
+<!-- APPLICATION MODAL -->
+<div id="modalBackdrop" class="modal-backdrop" style="display:none;">
+  <div class="modal-box">
+    <p>Enter the necessary text below, then press "Submit" to send your application.</p>
+
+    <form id="myForm">
+      <label>First name:</label>
+      <input type="text" id="fnameInput" name="fname">
+
+      <label>Last name:</label>
+      <input type="text" id="lnameInput" name="lname">
+
+      <label>Grade:</label>
+      <input type="text" id="gradeInput" name="grade">
+
+      <label>School:</label>
+      <input type="text" id="schoolInput" name="school">
+
+      <input type="submit" value="Submit" class="submit-btn">
+    </form>
+
+    <p id="result"></p>
+    <button onclick="closeModal()" class="close-btn">Close</button>
+  </div>
+</div>
+
+<!-- DARK MODE -->
+<section class="darkmode-section">
+  <h3>Dark Mode</h3>
+  <button onclick="toggleMode()" id="modeBtn">🌑 Dark Mode</button>
+</section>
+
+<!-- SCRIPTS -->
+<script>
+  function openModal() {
+    document.getElementById("modalBackdrop").style.display = "block";
+  }
+
+  function closeModal() {
+    document.getElementById("modalBackdrop").style.display = "none";
+  }
+
+  document.getElementById("myForm").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    let fname = document.getElementById("fnameInput").value;
+    let lname = document.getElementById("lnameInput").value;
+    let grade = document.getElementById("gradeInput").value;
+    let school = document.getElementById("schoolInput").value;
+
+    document.getElementById("result").innerHTML =
+      "Thank you, " + fname + " " + lname +
+      "! We received your application. We appreciate you for transferring from " +
+      school + ".";
+  });
+
+  function toggleMode() {
+    document.body.classList.toggle('light-mode');
+    const btn = document.getElementById("modeBtn");
+    if (document.body.classList.contains('light-mode')) {
+      btn.innerText = "☀️ Light Mode";
+    } else {
+      btn.innerText = "🌑 Dark Mode";
+    }
+  }
+</script>
+
+</body>
+</html>

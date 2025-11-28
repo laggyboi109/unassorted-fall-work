@@ -1,0 +1,245 @@
+/* ---------------------------------------------------------
+   GLOBAL BASE STYLE
+--------------------------------------------------------- */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #0A2342;
+  color: #FFD24C;
+  line-height: 1.6;
+}
+
+body.light-mode {
+  background-color: #ffffff;
+  color: #222222;
+}
+
+/* Page container spacing */
+.content-section,
+.darkmode-section {
+  width: 90%;
+  max-width: 1100px;
+  margin: 60px auto;
+}
+
+/* ---------------------------------------------------------
+   HEADER
+--------------------------------------------------------- */
+.site-header {
+  background-color: #000000;
+  padding: 1.2em 0;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+}
+
+.header-inner {
+  width: 90%;
+  max-width: 1300px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.site-title {
+  margin: 0;
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: #FFD24C;
+}
+
+/* ---------------------------------------------------------
+   NAVIGATION BAR
+--------------------------------------------------------- */
+.topnav a {
+  text-decoration: none;
+  color: #FFD24C;
+  margin-left: 25px;
+  font-weight: 600;
+  transition: 0.25s ease;
+}
+
+.topnav a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+body.light-mode .topnav a {
+  color: #0A2342;
+}
+
+body.light-mode .topnav a:hover {
+  color: #1A4D8F;
+}
+
+/* ---------------------------------------------------------
+   HERO SECTION
+--------------------------------------------------------- */
+.hero {
+  position: relative;
+  background-image: url('https://i.ibb.co/4gghPq6S/586d96bd-2414-4b25-bc4d-9cbf28861ffc.png'); /* Direct image URL */
+  background-size: cover;
+  background-position: center;
+  height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+/* Overlay for readability */
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(25, 29, 31, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Light-mode overlay */
+body.light-mode .hero-overlay {
+  background-color: rgba(255, 255, 255, 0.4);
+}
+
+/* Hero content */
+.hero-content {
+  text-align: center;
+  z-index: 2;
+  padding: 0 1em;
+}
+
+.hero-content h2 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5em;
+  color: #FFD24C;
+}
+
+body.light-mode .hero-content h2 {
+  color: #0A2342;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin-bottom: 1.5em;
+  color: #ffffff;
+}
+
+body.light-mode .hero-content p {
+  color: #0A2342;
+}
+
+/* Glowing button */
+.hero-btn {
+  padding: 0.8em 2em;
+  border: none;
+  border-radius: 5px;
+  background-color: #FFD24C;
+  color: #191d1f;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.hero-btn:hover {
+  box-shadow: 0 0 20px #FFD24C, 0 0 40px #FFD24C;
+  transform: translateY(-2px);
+}
+
+/* ---------------------------------------------------------
+   HEADINGS
+--------------------------------------------------------- */
+h2, h3 {
+  color: #FFD24C;
+  text-align: left;
+}
+
+body.light-mode h2,
+body.light-mode h3 {
+  color: #0A2342;
+}
+
+/* ---------------------------------------------------------
+   PARAGRAPH TEXT
+--------------------------------------------------------- */
+p {
+  font-size: 1.05rem;
+  max-width: 900px;
+}
+
+/* ---------------------------------------------------------
+   MODAL STYLING
+--------------------------------------------------------- */
+.modal-backdrop {
+  position: fixed;
+  z-index: 2000;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0,0,0,0.8);
+}
+
+.modal-box {
+  background: #191d1f;
+  padding: 2em 1.5em;
+  border-radius: 20px;
+  max-width: 380px;
+  margin: 120px auto;
+  color: #ffffff;
+}
+
+body.light-mode .modal-box {
+  background: #f0f0f0;
+  color: #333333;
+}
+
+/* Inputs */
+.modal-box input[type="text"] {
+  width: 100%;
+  padding: 0.5em;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: none;
+}
+
+/* Buttons */
+.submit-btn,
+.close-btn,
+#modeBtn,
+.hero-btn,
+button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  background-color: #FFD24C;
+  color: #0A2342;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.25s ease;
+  box-shadow: 0 0 0 transparent;
+}
+
+.submit-btn:hover,
+.close-btn:hover,
+.hero-btn:hover,
+#modeBtn:hover,
+button:hover {
+  background-color: #fff1b0;
+  box-shadow: 0 0 12px #FFD24C, 0 0 25px #FFD24C;
+}
+
+/* ---------------------------------------------------------
+   DARK MODE SECTION
+--------------------------------------------------------- */
+.darkmode-section {
+  text-align: center;
+}
+
+#modeBtn {
+  padding: 10px 25px;
+}
